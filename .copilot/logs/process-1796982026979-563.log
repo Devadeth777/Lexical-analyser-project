@@ -1,0 +1,5 @@
+2026-12-11T09:40:26.989Z [INFO] Native runtime logging initialized
+2026-12-11T09:40:27.016Z [WARNING] [rust:standalone_host::standalone::transport] Unable to locate runtime-bundled skills beside the native runtime
+2026-12-11T09:40:30.732Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-11T09:40:30.733Z [WARNING] [rust:rt_managed_settings_ingest] [managedSettings] server policy fetch failed ([fetchManagedSettings] Network error: proxy resolution failed: the SDK client's proxy resolution callback failed) — using cached no-policy
+2026-12-11T09:40:30.733Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false, policyHelperDiagnostics=0

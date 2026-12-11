@@ -7,16 +7,12 @@ int main()
 
     for(i=0;i<num;i++)
     {
-        for(j=2*num;j>2*i;j--)
+        for(j=0;j<2*num-1;j++)
         {
-            if(j==num-1-i || j==num-1+i || i==num-1)
-            {
+            if(j == i || j == 2*num-2-i || i == 0)
                 printf("*");
-            }
             else
-            {
                 printf(" ");
-            }
         }
         printf("\n");
     }

@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main ()
+{
+    int num=0x12345678;
+    int *iptr;
+    chat *cptr;
+    iptr=&num;
+    cptr=(char *)&num;
+    printf("%x\n",*iptr);
+    printf("%x\n\n",*cptr);
+    *cptr=0x12;
+    printf("%x\n",*iptr);
+    printf("%x\n\n",*cptr);
+    return 0;
+
+
+
+
+}

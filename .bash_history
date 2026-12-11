@@ -943,3 +943,420 @@ gcc digicount.c
 touch primereverse.c
 gcc pyra123lateral.c
 ./a.out
+ls -a
+git status
+git add .
+git commit -m "upload"
+git push 
+gcc 123lateral.c
+gcc pyra123lateral.c
+./a.out
+gcc pyra123lateral.c
+./a.out
+gcc pyra123lateral.c
+./a.out
+gcc goto.c
+./a.out
+mkdir recursion.c
+cd recursion.c
+touch decBinary.c
+touch fact.c
+touch primereverse.c
+touch digicount.c
+touch 1_toN.c
+touch fibonacci.c
+gcc fibonacci.c
+./a.out
+touch prime.c
+touch gdc.c
+mkdir programming
+cd programming
+touch minmax.c
+gcc minmax.c
+./a.out
+touch perfect.c
+gcc perfect.c
+./a.out
+gcc perfect.c
+./a.out
+gcc perfect.c
+./a.out
+gcc perfect.c
+./a.out
+gcc perfect.c
+./a.out
+touch delete.c
+gcc  delete.c
+./a.out
+gcc  delete.c
+./a.out
+touch evenodd.c
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+gcc evenodd.c
+./a.out
+touch duplicate.c
+gcc duplicate.c
+./a.out
+touch zeroshift.c
+gcc zeroshift.c
+touch zeroshift.c
+./a.out
+touch zeroshift.c
+./a.out
+touch zeroshift.c
+./a.out
+touch zeroshift.c
+./a.out
+gcc zeroshift.c
+./a.out
+touch intersection.c
+gcc intersection.c
+./a.out
+gcc intersection.c
+./a.out
+touch repeted.c
+touch mainfact.c
+gcc mainfact.c
+./a.out
+gcc mainfact.c
+./a.out
+gcc mainfact.c
+./a.out
+gcc mainfact.c
+./a.out
+touch squareroot.c
+gcc squareroot.c
+./a.out
+gcc squareroot.c
+./a.out
+mkdir suhailArraymkdir suhailArray1D
+cd  suhailArray1D
+touch sumAverage.c
+gcc sumAverage.c
+./a.out
+touch elementsearch.c
+gcc  elementsearch.c
+./a.out
+gcc  elementsearch.c
+./a.out
+touch reverse.c
+gcc  reverse.c
+./a.out
+gcc  reverse.c
+./a.out
+gcc  reverse.c
+./a.out
+gcc  reverse.c
+./a.out
+touch largsmall.c
+touch reversedigit.c
+gcc  reversedigit.c
+./a.out
+gcc  reversedigit.c
+./a.out
+gcc  reversedigit.c
+./a.out
+gcc  reversedigit.c
+./a.out
+gcc  reversedigit.c
+./a.out
+touch ascendingdescenting.c
+./a.out
+touch ascendingdescenting.c
+./a.out
+3
+2
+touch ascendingdescenting.c
+./a.out
+gcc  ascendingdescenting.c
+./a.out
+gcc  ascendingdescenting.c
+./a.out
+touch zeroshift.c
+gcc zeroshift.c
+./a.out
+gcc zeroshift.c
+./a.out
+touch palindrome.c
+gcc  palindrome.c
+./a.out
+a
+./a.out
+a
+./a.out
+gcc  palindrome.c
+./a.out
+gcc  palindrome.c
+./a.out
+touch unique.c
+gcc  unique.c
+./a.out
+gcc  unique.c
+./a.out
+gcc  unique.c
+./a.out
+uniqueprint.c
+touc uniqueprint.c
+touch uniqueprint.c
+gcc  uniqueprint.c
+./a.out
+gcc  uniqueprint.c
+./a.out
+gcc  uniqueprint.c
+./a.out
+gcc  uniqueprint.c
+./a.out
+gcc  uniqueprint.c
+./a.out
+4
+touch repeted.c
+gcc repeted.c
+./a.out
+gcc repeted.c
+./a.out
+touch frequency.c
+touch union.c
+gcc union.c
+./a.out
+gcc union.c
+./a.out
+gcc union.c
+./a.out
+gcc union.c
+./a.out
+gcc union.c
+./a.out
+touch intersection.c
+gcc union.c
+gcc intersection.c
+./a.out
+touch laargestpair.c
+gcc laargestpair.c
+./a.out
+mkdir pointer
+cd pointer
+touch pointertest.c
+gcc  pointertest.c
+gcc -v
+gcc  pointertest.c
+touch pointersize.c
+gcc pointersize.c
+./a.out
+touch pointertest2.c
+gcc pointertest2.c
+./a.out
+gcc pointertest2.c
+./a.out
+gcc pointertest2.c
+./a.out
+gcc pointertest2.c
+./a.out
+touc hduplicate.c
+touch duplicate.c
+gcc pyra123lateral.c
+./a.out
+touch pointertest3.c
+gcc pointertest3.c
+./a.out
+gcc pointertest3.c
+./a.out
+gcc pointertest3.c
+./a.out
+touch intcharaEndian .c
+gcc intcharaEndian .c
+gcc intcharaEndia .c
+touch littleorbig.c
+touch nthlargest.c
+touch 1212pet.c
+gcc 1212pet.c
+./a.out
+gcc 1212pet.c
+./a.out
+gcc 1212pet.c
+./a.out
+touch test4.c
+gcc test4.c
+./a.out
+touch  tes54.c
+gcc  tes54.c
+./a.out
+touch read.c
+gcc  read.c
+gcc read.c
+./a.out
+touch array.c
+gcc  array.c
+./a.out
+touch duplicateREmoval.c
+touch callbyreference.c
+gcc callbyreference.c
+./a.out
+gcc callbyreference.c
+./a.out
+gcc callbyreference.c
+./a.out
+gcc callbyreference.c
+./a.out
+touch squarecube.c
+gcc  squarecube.c
+./a.out
+gcc  squarecube.c
+./a.out
+touch sumproduct.c
+gcc sumproduct.c
+./a.out
+touch hw.c
+gcc hw.c
+./a.out
+gcc hw.c
+./a.out
+gcc hw.c
+./a.out
+gcc hw.c
+./a.out
+gcc hw.c
+./a.out
+gcc hw.c
+./a.out
+touch returningarr.c
+gcc returningarr.c
+./a.out
+gcc  returningarr.c
+touch funret_array.c
+gcc hw.c
+gcc invertedleft.c
+./a.out
+gcc lefthalf.c
+./a.out
+gcc paralelogram.c
+./a.out
+gcc X_number.c
+./a.out
+gcc floyid.c
+./a.out
+mkdir strings
+cd strings
+touch strprint.c
+gcc strprint.c
+./a.out
+gcc strprint.c
+./a.out
+gcc strprint.c
+./a.out
+touch stringCMpare.c
+gcc stringCMpare.c
+./a.out
+touch stringmanipulation.c
+touch strlen.c
+gcc strlen.c
+./a.out
+touch passtofunc.c
+gcc  passtofunc.c
+./a.out
+touch printfromnum.c
+gcc  printfromnum.c
+./a.out
+touch scanString.c
+gcc  scanString.c
+./a.out
+gcc  scanString.c
+./a.out
+touch atoi.c
+gcc  atoi.c
+touch aoti2.c
+gcc atoi2.c
+gcc  aoti2.c
+./a.out
+gcc  aoti2.c
+gcc atoi2.c
+gcc aoti2.c
+./a.out
+gcc aoti2.c
+./a.out
+gcc aoti2.c
+./a.out
+touch itoa.c
+touch hayneedle.c
+touch atoi.c
+gcc atoi.c
+./a.out
+touich itoatest.c
+touch itoatest.c
+gcc  itoatest.c
+./a.out
+touch itoatest.c
+touch strlen.c
+touch strleusingpointern.c
+touch strcoopy.c
+gcc  strcoopy.c
+./a.out
+gcc  strcoopy.c
+touch stconcatvikas.c
+gcc diamond.c
+5
+gcc diamond.c
+./a.out
+gcc fullpyramid
+gcc fullpyramid.c
+./a.out
+gcc hollopyramid.c
+./a.out
+gcc hollowinvpyramid.c
+gcc hollowinvpiramid.c
+./a.out
+gcc hollowinvpiramid.c
+./a.out
+gcc inverted.c
+./a.out
+gcc X_number.c
+./a.out
+gcc pyra123lateral.c
+./a.out
+occuranceCHAR.c
+touch occuranceCHAR.c
+gcc occuranceCHAR.c
+./a.out
+gcc occuranceCHAR.c
+./a.out
+touch upperlower.c
+gcc  upperlower.c
+./a.out
+gcc  upperlower.c
+./a.out
+touch Anagram.c
+gcc  Anagram.c
+./a.out
+gcc  Anagram.c
+./a.out
+touch anagramEASy.c
+touch remocechar.c
+gcc  remocechar.c
+./a.out
+mkdir storageclass
+cd storageclass
+touch file1.c
+touch file2.c
+touch file3.c
+gcc file1.c file2.c file3.c
+./a.out
+gcc file1.c file2.c file3.c
+./a.out
+11AW34ZSE5RDZXDRDX VBGJUIIJHNJKIOP[PLKMN ,.L;'[]
+touch blankspace.c
+gcc blankspace.c
+./a.out
+gcc blankspace.c
+./a.out
+gcc blankspace.c
+./a.out

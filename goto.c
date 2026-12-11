@@ -1,9 +1,15 @@
-#include<stdio.h>
+#include <stdio.h>
+
+void display(int x)
+{
+    x = 20;
+    printf("%d ", x);
+}
+
 int main()
 {
-    printf("hello");
-    hii:
-    printf("hey");
-    goto hii;
+    int a = 10;
+    display(a);
+    printf("%d", a);
     return 0;
 }

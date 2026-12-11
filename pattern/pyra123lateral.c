@@ -15,7 +15,7 @@ int main()
         printf("\n");
     }
      for(i=0;i<num;i++)
-    {   ch2=num-(num-2)+i;
+    {   ch2=2+i;
         for (j=num-1-i;j>=1;j--)
         {
             printf("%d ",ch2);
